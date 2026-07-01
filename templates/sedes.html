@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sedes Institucionales</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+<div class="container my-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2>🏫 Sedes de Desarrollo Comunitario PEC</h2>
+        <a href="/menu" class="btn btn-dark">Volver al Menú</a>
+    </div>
+
+    <div class="row">
+        <div class="col-md-4 mb-4">
+            <div class="card shadow">
+                <div class="card-header bg-success text-white fw-bold">Registrar Nueva Sede</div>
+                <div class="card-body">
+                    <!-- Ruta exacta vinculada a Python -->
+                    <form action="/guardar_sede" method="POST">
+                        <div class="mb-3">
+                            <label class="form-label">Nombre de la Sede</label>
+                            <input type="text" name="nombre" class="form-control" placeholder="Ej: Cabecera Municipal" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Dirección / Localización</label>
+                            <input type="text" name="direccion" class="form-control" placeholder="Ej: Av. Juárez No. 10" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Enlace o Encargado</label>
+                            <input type="text" name="responsable" class="form-control" placeholder="Ej: Delegación de Control" required>
+                        </div>
+                        <button type="submit" class="btn btn-success w-100">Guardar Sede</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-8">
+            <div class="card shadow">
+                <div class="card-body p-0">
+                    <table class="table table-striped mb-0">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>Sede</th>
+                                <th>Dirección</th>
+                                <th>Responsable Institucional</th>
+                                <th>Acción</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for sd in sedes %}
+                            <tr>
+                                <td class="fw-bold">{{ sd.nombre }}</td>
+                                <td>{{ sd.direccion }}</td>
+                                <td><span class="badge bg-secondary">{{ sd.responsable }}</span></td>
+                                <td><a href="/eliminar_sede/{{ sd._id }}" class="btn btn-sm btn-danger">Eliminar</a></td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

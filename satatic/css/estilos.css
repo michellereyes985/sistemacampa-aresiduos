@@ -1,0 +1,108 @@
+/* =====================================================
+   DISEÑO ECOLÓGICO CORPORATIVO (ALTA VISIBILIDAD)
+===================================================== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f3f7f4;
+    background-image: linear-gradient(to bottom, rgba(243, 247, 244, 0.85), rgba(243, 247, 244, 0.95)), 
+                      url("https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?q=80&w=1200");
+    background-attachment: fixed;
+    background-size: cover;
+    color: #1e2924;
+}
+
+/* Títulos sin brillos luminosos, legibles al 100% */
+h1, h2, h3, .navbar-brand {
+    font-weight: 700 !important;
+    color: #0f5132 !important;
+    text-shadow: none !important;
+}
+
+/* Tarjetas limpias con sombras suaves */
+.card {
+    background-color: #ffffff !important;
+    border: 1px solid #d2e7dc !important;
+    border-radius: 12px !important;
+    box-shadow: 0 4px 12px rgba(15, 81, 50, 0.08) !important;
+}
+
+.card-header {
+    background-color: #e2f0e9 !important;
+    border-bottom: 1px solid #c3e1d2 !important;
+    color: #0f5132 !important;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* =====================================================
+   TABLAS CORPORATIVAS SÓLIDAS
+===================================================== */
+.table {
+    color: #1e2924 !important;
+    background-color: #ffffff !important;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #f1f8f4 !important;
+}
+
+.table th {
+    background-color: #0f5132 !important;
+    color: #ffffff !important;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
+/* Resaltado elegante de los docentes */
+.resaltado-maestro {
+    color: #146c43 !important;
+    font-weight: bold;
+    background-color: #e8f5e9;
+    padding: 4px 8px;
+    border-radius: 6px;
+    display: inline-block;
+}
+
+/* Inputs claros y con alto contraste */
+.form-control, .form-select {
+    background-color: #ffffff !important;
+    border: 1px solid #a3cfbb !important;
+    color: #1e2924 !important;
+}
+
+.form-control:focus {
+    border-color: #198754 !important;
+    box-shadow: 0 0 0 0.25rem rgba(25, 135, 84, 0.25) !important;
+}
+
+/* =====================================================
+   BADGES DE CONTROL DE ESTADOS
+===================================================== */
+.badge-pendiente {
+    background-color: #fff3cd;
+    border: 1px solid #ffecb5;
+    color: #664d03;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 13px;
+    display: inline-block;
+}
+
+.badge-realizada {
+    background-color: #d1e7dd;
+    border: 1px solid #a3cfbb;
+    color: #0f5132;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 13px;
+    display: inline-block;
+}
+
+.navbar {
+    background-color: #0f5132 !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
